@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Hi, I'm Chihab Eddine Sabiki</h1>
-<h3 align="center">Data Science & AI Engineer | MSc Candidate | Builder of scalable AI systems</h3>
+<h3 align="center">AI Engineer | Data Science MSc Candidate | Deep Learning, Computer Vision, NLP & Big Data Systems</h3>
 
 <p align="center">
   <a href="mailto:chihabeddinesabiki@gmail.com">
@@ -18,21 +18,22 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=700&color=49DCB1&center=true&vCenter=true&width=900&lines=AI+solutions+for+real+business+problems;Deep+Learning+%7C+NLP+%7C+Computer+Vision;Big+Data+pipelines+with+Spark%2C+Hadoop+and+MLlib;Clean+software%2C+sharp+analytics%2C+useful+products" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=650&color=49DCB1&center=true&vCenter=true&width=980&lines=I+build+AI+systems+that+solve+real+problems;Deep+Learning+%7C+Computer+Vision+%7C+NLP+%7C+Big+Data;SurgiVision+%7C+BCI+System+%7C+SeismoAI;From+research+ideas+to+working+software" alt="Typing SVG" />
 </p>
 
 ---
 
-### About me
+### AI engineering profile
 
-I am a Data Science and AI Engineer with a Computer Engineering background, currently pursuing an MSc in Data Science & AI at Istanbul Aydin University.
+I am an AI Engineer with a Computer Engineering background, currently pursuing an MSc in Data Science & AI at Istanbul Aydin University.
 
-I build machine learning systems that connect strong engineering with practical impact: predictive models, NLP pipelines, computer vision applications, big data recommendation engines, and full-stack AI tools.
+My work sits at the intersection of deep learning, computer vision, NLP, big data engineering, and applied software development. I focus on building systems that are not only accurate in notebooks, but structured enough to become usable products.
 
-- Currently working on AI solutions, scalable ML applications, and performance optimization.
-- Strongest stack: Python, TensorFlow, Scikit-learn, Pandas, NumPy, Spark, Hadoop, MLlib, Flask, SQL.
-- Interested in applied AI for disaster risk, automation, moderation, recommendations, and intelligent decision support.
-- Creative side: UI/UX, graphic design, photography, drawing, video editing, and violin.
+- Built ML systems reaching up to **98% recommendation accuracy**, **97% NLP precision**, and **97% real-time lane detection accuracy** across academic and applied projects.
+- Strongest stack: **Python, TensorFlow, Scikit-learn, Pandas, NumPy, Spark, Hadoop, MLlib, Flask, SQL**.
+- Experienced in **CNNs, BERT-based NLP, transfer learning, CatBoost, recommendation systems, real-time evaluation pipelines, and data-driven dashboards**.
+- Currently building advanced AI systems in **medical computer vision**, **brain-computer interfaces**, and **disaster risk intelligence**.
+- Creative edge: UI/UX, graphic design, multimedia content, photography, drawing, and violin.
 
 ---
 
@@ -56,10 +57,24 @@ I build machine learning systems that connect strong engineering with practical 
 
 | Project | What it does | Stack |
 |---|---|---|
+| **SurgiVision** | Active medical AI project focused on surgical vision intelligence, visual understanding, and decision-support workflows for healthcare environments. | Computer Vision, Deep Learning, Medical AI |
+| **BCI System** | Active brain-computer interface system exploring neural-signal-driven interaction and intelligent interpretation pipelines. | AI, Signal Processing, Neurotechnology |
 | **SeismoAI** | Physics-informed AI framework for aftershock risk estimation and post-earthquake building damage assessment from seismic laws and imagery. | Deep Learning, CatBoost, Transfer Learning, Computer Vision |
 | **Netflix Recommendation System** | Hybrid recommendation engine using content-based and collaborative filtering for large-scale movie recommendations. | Spark, Hadoop, MLlib, Big Data |
 | **Toxic Comment Classification** | NLP moderation pipeline comparing TF-IDF + Logistic Regression against BERT + CNN, with CSV ingestion and interactive Flask reports. | BERT, CNN, Scikit-learn, Flask, Pandas |
 | **Autonomous Vehicle Simulation** | CNN-based simulation for lane detection and driving behavior in dynamic environments. | Computer Vision, CNN, Python |
+
+---
+
+### Strength areas
+
+```text
+AI Engineering       Deep learning pipelines, model evaluation, optimization
+Computer Vision      CNN architectures, image-based assessment, real-time detection
+NLP                  BERT, CNN text classifiers, TF-IDF baselines, moderation systems
+Big Data             Spark, Hadoop, MLlib, large-scale recommendation workflows
+Software             Flask apps, APIs, dashboards, SQL, clean project structure
+```
 
 ---
 
@@ -91,12 +106,13 @@ IT Intern                         MATHE, Bouskoura                 2023 - 2024
 
 ```python
 class ChihabSabiki:
-    role = "Data Science & AI Engineer"
-    focus = ["Machine Learning", "Deep Learning", "NLP", "Computer Vision", "Big Data"]
-    values = ["useful systems", "clean code", "measurable impact", "creative execution"]
+    role = "AI Engineer"
+    focus = ["Deep Learning", "Computer Vision", "NLP", "Big Data", "Medical AI"]
+    active_projects = ["SurgiVision", "BCI System", "SeismoAI"]
+    values = ["high-performance models", "clean software", "measurable impact"]
 
     def currently_building(self):
-        return "AI products that turn data into decisions"
+        return "intelligent systems that move from research to real-world use"
 ```
 
 ---
