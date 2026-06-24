@@ -1,0 +1,76 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Floating AI developer banner</title>
+  <desc id="desc">Animated GitHub profile banner with floating code, neural network nodes, and data science visual elements.</desc>
+  <style>
+    .bg { fill: #07111f; }
+    .grid { stroke: #1f9d8a; stroke-width: 1; opacity: .13; }
+    .line { stroke: #49dcb1; stroke-width: 1.4; opacity: .38; }
+    .node { fill: #49dcb1; filter: drop-shadow(0 0 8px #49dcb1); }
+    .node2 { fill: #7aa2ff; filter: drop-shadow(0 0 8px #7aa2ff); }
+    .panel { fill: rgba(255,255,255,.045); stroke: rgba(255,255,255,.14); }
+    .txt { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; fill: #d9fff4; }
+    .muted { fill: #8fb9c8; }
+    .accent { fill: #49dcb1; }
+    .blue { fill: #7aa2ff; }
+    .float-slow { animation: floatSlow 7s ease-in-out infinite; }
+    .float-med { animation: floatMed 5.5s ease-in-out infinite; }
+    .float-fast { animation: floatFast 4.6s ease-in-out infinite; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: center; }
+    .dash { stroke-dasharray: 5 9; animation: dash 16s linear infinite; }
+    @keyframes floatSlow { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-16px); } }
+    @keyframes floatMed { 0%,100% { transform: translateY(0px) translateX(0px); } 50% { transform: translateY(-12px) translateX(8px); } }
+    @keyframes floatFast { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-22px); } }
+    @keyframes pulse { 0%,100% { opacity: .55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.15); } }
+    @keyframes dash { to { stroke-dashoffset: -220; } }
+  </style>
+
+  <rect class="bg" width="1200" height="360" rx="28"/>
+  <path d="M0 285 C190 245 260 340 430 292 C620 239 735 250 910 303 C1030 340 1110 314 1200 278 V360 H0 V285Z" fill="#0d2a35" opacity=".92"/>
+  <path d="M0 300 C180 264 305 330 455 298 C620 262 770 275 915 322 C1035 360 1120 325 1200 296 V360 H0 V300Z" fill="#0b1f35" opacity=".86"/>
+
+  <g opacity=".75">
+    <path class="grid" d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200"/>
+    <path class="grid" d="M100 0V360M200 0V360M300 0V360M400 0V360M500 0V360M600 0V360M700 0V360M800 0V360M900 0V360M1000 0V360M1100 0V360"/>
+  </g>
+
+  <g class="float-slow">
+    <rect x="78" y="72" width="304" height="136" rx="16" class="panel"/>
+    <text x="104" y="110" class="txt" font-size="19">def build_ai_solution():</text>
+    <text x="132" y="142" class="txt muted" font-size="17">data = clean(raw_stream)</text>
+    <text x="132" y="174" class="txt accent" font-size="17">return model.predict(data)</text>
+  </g>
+
+  <g class="float-med">
+    <rect x="808" y="58" width="284" height="116" rx="16" class="panel"/>
+    <text x="834" y="96" class="txt blue" font-size="18">SeismoAI</text>
+    <text x="834" y="126" class="txt muted" font-size="16">risk estimation</text>
+    <text x="834" y="152" class="txt accent" font-size="16">damage assessment</text>
+  </g>
+
+  <g class="float-fast">
+    <rect x="728" y="222" width="244" height="74" rx="15" class="panel"/>
+    <text x="754" y="252" class="txt" font-size="17">Spark | NLP | CV</text>
+    <text x="754" y="278" class="txt muted" font-size="15">large-scale ML systems</text>
+  </g>
+
+  <g transform="translate(470 66)">
+    <path class="line dash" d="M32 94L120 34L226 72L304 20L386 102L470 56"/>
+    <path class="line dash" d="M32 94L144 144L226 72L332 156L386 102"/>
+    <path class="line dash" d="M120 34L144 144M304 20L332 156M470 56L386 102"/>
+    <circle class="node pulse" cx="32" cy="94" r="7"/>
+    <circle class="node2 pulse" cx="120" cy="34" r="8" style="animation-delay:.2s"/>
+    <circle class="node pulse" cx="144" cy="144" r="7" style="animation-delay:.4s"/>
+    <circle class="node2 pulse" cx="226" cy="72" r="10" style="animation-delay:.6s"/>
+    <circle class="node pulse" cx="304" cy="20" r="7" style="animation-delay:.8s"/>
+    <circle class="node2 pulse" cx="332" cy="156" r="8" style="animation-delay:1s"/>
+    <circle class="node pulse" cx="386" cy="102" r="9" style="animation-delay:1.2s"/>
+    <circle class="node2 pulse" cx="470" cy="56" r="7" style="animation-delay:1.4s"/>
+  </g>
+
+  <g class="float-med" opacity=".85">
+    <text x="130" y="282" class="txt muted" font-size="18">&lt;/&gt;</text>
+    <text x="250" y="262" class="txt accent" font-size="18">CNN</text>
+    <text x="1048" y="238" class="txt blue" font-size="18">BERT</text>
+    <text x="1024" y="290" class="txt muted" font-size="18">MLlib</text>
+  </g>
+</svg>
