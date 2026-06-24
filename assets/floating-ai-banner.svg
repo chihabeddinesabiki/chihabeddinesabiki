@@ -1,6 +1,6 @@
 <svg width="1400" height="420" viewBox="0 0 1400 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Chihab Eddine Sabiki AI engineering banner</title>
-  <desc id="desc">Animated professional GitHub profile banner focused on AI engineering, deep learning, computer vision, NLP, big data, and medical AI systems.</desc>
+  <desc id="desc">Animated professional GitHub profile banner focused on AI engineering, machine learning, deep learning, computer vision, NLP, big data, and medical AI systems.</desc>
   <style>
     .bg { fill: #07111f; }
     .grid { stroke: #2dd4bf; stroke-width: 1; opacity: .1; }
@@ -41,25 +41,25 @@
 
   <g transform="translate(78 76)">
     <text x="0" y="0" class="title" font-size="50">Chihab Eddine Sabiki</text>
-    <text x="0" y="44" class="subtitle" font-size="23">AI Engineer building intelligent, scalable, production-minded systems</text>
+    <text x="0" y="44" class="subtitle" font-size="23">Machine Learning &amp; Deep Learning Engineer building scalable AI systems</text>
 
     <g transform="translate(0 84)">
-      <rect x="0" y="0" width="188" height="42" rx="21" fill="#49dcb1" opacity=".16" stroke="#49dcb1" stroke-opacity=".45"/>
-      <text x="22" y="27" class="mono accent" font-size="16">Deep Learning</text>
-      <rect x="208" y="0" width="172" height="42" rx="21" fill="#7aa2ff" opacity=".15" stroke="#7aa2ff" stroke-opacity=".45"/>
-      <text x="230" y="27" class="mono blue" font-size="16">Computer Vision</text>
-      <rect x="400" y="0" width="92" height="42" rx="21" fill="#49dcb1" opacity=".14" stroke="#49dcb1" stroke-opacity=".38"/>
-      <text x="426" y="27" class="mono accent" font-size="16">NLP</text>
-      <rect x="512" y="0" width="126" height="42" rx="21" fill="#7aa2ff" opacity=".13" stroke="#7aa2ff" stroke-opacity=".38"/>
-      <text x="536" y="27" class="mono blue" font-size="16">Big Data</text>
+      <rect x="0" y="0" width="202" height="42" rx="21" fill="#49dcb1" opacity=".16" stroke="#49dcb1" stroke-opacity=".45"/>
+      <text x="22" y="27" class="mono accent" font-size="16">Machine Learning</text>
+      <rect x="222" y="0" width="188" height="42" rx="21" fill="#7aa2ff" opacity=".15" stroke="#7aa2ff" stroke-opacity=".45"/>
+      <text x="244" y="27" class="mono blue" font-size="16">Deep Learning</text>
+      <rect x="430" y="0" width="172" height="42" rx="21" fill="#49dcb1" opacity=".14" stroke="#49dcb1" stroke-opacity=".38"/>
+      <text x="452" y="27" class="mono accent" font-size="16">Computer Vision</text>
+      <rect x="622" y="0" width="92" height="42" rx="21" fill="#7aa2ff" opacity=".13" stroke="#7aa2ff" stroke-opacity=".38"/>
+      <text x="648" y="27" class="mono blue" font-size="16">NLP</text>
     </g>
   </g>
 
   <g class="float-a">
     <rect x="90" y="254" width="360" height="104" rx="16" class="panel"/>
     <text x="118" y="290" class="mono" font-size="18">model_stack = [</text>
-    <text x="150" y="319" class="mono accent" font-size="17">"TensorFlow", "BERT", "CNN",</text>
-    <text x="150" y="346" class="mono blue" font-size="17">"Spark", "CatBoost", "Flask"</text>
+    <text x="150" y="319" class="mono accent" font-size="17">"TensorFlow", "Scikit-learn",</text>
+    <text x="150" y="346" class="mono blue" font-size="17">"BERT", "CNN", "Spark"</text>
   </g>
 
   <g transform="translate(692 64)">

@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Hi, I'm Chihab Eddine Sabiki</h1>
-<h3 align="center">AI Engineer | Data Science MSc Candidate | Deep Learning, Computer Vision, NLP & Big Data Systems</h3>
+<h3 align="center">Machine Learning & Deep Learning Engineer | Computer Vision, NLP & Big Data Systems</h3>
 
 <p align="center">
   <a href="mailto:chihabeddinesabiki@gmail.com">
@@ -18,18 +18,18 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=650&color=49DCB1&center=true&vCenter=true&width=980&lines=I+build+AI+systems+that+solve+real+problems;Deep+Learning+%7C+Computer+Vision+%7C+NLP+%7C+Big+Data;SurgiVision+%7C+BCI+System+%7C+SeismoAI;From+research+ideas+to+working+software" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=650&color=49DCB1&center=true&vCenter=true&width=980&lines=Machine+Learning+%7C+Deep+Learning+%7C+Applied+AI;I+build+AI+systems+that+solve+real+problems;Computer+Vision+%7C+NLP+%7C+Big+Data;SurgiVision+%7C+BCI+System+%7C+SeismoAI" alt="Typing SVG" />
 </p>
 
 ---
 
 ### AI engineering profile
 
-I am an AI Engineer with a Computer Engineering background, currently pursuing an MSc in Data Science & AI at Istanbul Aydin University.
+I am a Machine Learning and Deep Learning Engineer with a Computer Engineering background, currently pursuing an MSc in Data Science & AI at Istanbul Aydin University.
 
-My work sits at the intersection of deep learning, computer vision, NLP, big data engineering, and applied software development. I focus on building systems that are not only accurate in notebooks, but structured enough to become usable products.
+My work sits at the intersection of machine learning, deep learning, computer vision, NLP, big data engineering, and applied software development. I focus on building systems that are not only accurate in notebooks, but structured enough to become usable products.
 
-- Built ML systems reaching up to **98% recommendation accuracy**, **97% NLP precision**, and **97% real-time lane detection accuracy** across academic and applied projects.
+- Built machine learning and deep learning systems reaching up to **98% recommendation accuracy**, **97% NLP precision**, and **97% real-time lane detection accuracy** across academic and applied projects.
 - Strongest stack: **Python, TensorFlow, Scikit-learn, Pandas, NumPy, Spark, Hadoop, MLlib, Flask, SQL**.
 - Experienced in **CNNs, BERT-based NLP, transfer learning, CatBoost, recommendation systems, real-time evaluation pipelines, and data-driven dashboards**.
 - Currently building advanced AI systems in **medical computer vision**, **brain-computer interfaces**, and **disaster risk intelligence**.
@@ -46,10 +46,22 @@ My work sits at the intersection of deep learning, computer vision, NLP, big dat
 <p align="center">
   <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark" />
   <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=111827" alt="Hadoop" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
   <img src="https://img.shields.io/badge/NLP-BERT-7AA2FF?style=flat-square" alt="BERT NLP" />
   <img src="https://img.shields.io/badge/Deep%20Learning-CNN-49DCB1?style=flat-square" alt="CNN Deep Learning" />
   <img src="https://img.shields.io/badge/Data%20Mining-Analytics-0F172A?style=flat-square" alt="Data Mining" />
 </p>
+
+---
+
+### Machine Learning & Deep Learning
+
+```text
+Machine Learning     Scikit-learn, CatBoost, model selection, feature engineering
+Deep Learning        TensorFlow, CNNs, BERT-based architectures, transfer learning
+Model Evaluation     Precision, F1-score, accuracy, real-time performance analysis
+Applied AI           Recommendation engines, moderation systems, medical vision, risk models
+```
 
 ---
 
@@ -69,7 +81,7 @@ My work sits at the intersection of deep learning, computer vision, NLP, big dat
 ### Strength areas
 
 ```text
-AI Engineering       Deep learning pipelines, model evaluation, optimization
+AI Engineering       Machine learning pipelines, deep learning systems, optimization
 Computer Vision      CNN architectures, image-based assessment, real-time detection
 NLP                  BERT, CNN text classifiers, TF-IDF baselines, moderation systems
 Big Data             Spark, Hadoop, MLlib, large-scale recommendation workflows
@@ -106,8 +118,8 @@ IT Intern                         MATHE, Bouskoura                 2023 - 2024
 
 ```python
 class ChihabSabiki:
-    role = "AI Engineer"
-    focus = ["Deep Learning", "Computer Vision", "NLP", "Big Data", "Medical AI"]
+    role = "Machine Learning & Deep Learning Engineer"
+    focus = ["Machine Learning", "Deep Learning", "Computer Vision", "NLP", "Big Data"]
     active_projects = ["SurgiVision", "BCI System", "SeismoAI"]
     values = ["high-performance models", "clean software", "measurable impact"]
 
